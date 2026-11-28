@@ -1,0 +1,8 @@
+{
+ "configuracao_id": 32,
+ "taxa": 0.0357,
+ "decaimento": 0.9517,
+ "log10tempfinal": -3.5405,
+ "scores": "25/15/8/1",
+ "fonte": "D:/IFNMG/TCC2/ALNS-Fluxo_minimo/irace_fluxo/execucao/irace.Rdata"
+}

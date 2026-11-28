@@ -1,0 +1,20 @@
+# Espaço de configuração do ALNS para o CFLP
+#
+# Contém apenas os quatro parâmetros sem valor definido em trabalhos anteriores.
+# Parâmetros fixos, definidos por Ropke & Pisinger (2006):
+#   temp_inicial_rel = 0.05   Porcentagem que calibra a temperatura inicial
+#   vies_selecao     = 3      Expoente do viés no sorteio dos operadores de remoção
+#
+# nome             switch                tipo  valores
+taxa               "--taxa="             r     (0.005, 0.300)
+decaimento         "--decaimento="       r     (0.50, 0.99)
+log10tempfinal     "--log10tempfinal="   r     (-5.0, -1.0)
+scores             "--scores="           c     ("25/15/8/1", "33/9/13/0", "25/5/1/0", "5/2/1/0.5")
+
+# taxa             Grau de destruição: fração das instalações abertas fechadas por iteração.
+# decaimento       Fator de decaimento: parcela do peso anterior conservada na roleta.
+# log10tempfinal   Patamar de temperatura: temperatura mínima, como fração da temperatura
+#                  inicial (10^x).
+# scores           Pontuações da roleta: valores atribuídos, nessa ordem, a nova melhor
+#                  solução global, melhora sobre a solução corrente, solução aceita sem
+#                  melhora e rejeição. Escolha entre quatro conjuntos.

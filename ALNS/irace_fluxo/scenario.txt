@@ -1,0 +1,37 @@
+## Cenário de configuração automática do ALNS para o CFLP
+##
+## Execução: irace --scenario scenario.txt
+##
+## Cada execução do ALNS é limitada a 60 s e a 1/5 do teto de iterações da célula
+## da instância (ver LIMITE_S em target-runner.py e calibracao_alns_fluxo.json).
+
+parameterFile       = "./parameters.txt"
+execDir             = "./execucao"
+
+targetRunner        = "./target-runner.py"
+## Necessário no Windows, onde arquivos .py não são executáveis diretamente.
+targetRunnerLauncher = "python"
+
+trainInstancesFile  = "./instancias-treino.txt"
+testInstancesFile   = "./instancias-teste.txt"
+
+## Orçamento: número máximo de execuções do ALNS (cerca de 5 h com 60 s por execução).
+maxExperiments      = 300
+
+## O ALNS é estocástico: cada par (configuração, instância) usa uma semente diferente.
+deterministic       = 0
+
+## Corrida: cada configuração é avaliada em 5 instâncias antes da primeira eliminação
+## e em mais uma a cada teste seguinte.
+firstTest           = 5
+eachTest            = 1
+
+## Avaliação das configurações de elite nas instâncias de teste, disjuntas das de treino.
+testNbElites        = 3
+testIterationElites = 1
+
+## Semente do configurador, para reprodutibilidade.
+seed                = 42
+
+## Número de execuções simultâneas.
+parallel            = 1

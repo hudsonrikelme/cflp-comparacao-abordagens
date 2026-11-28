@@ -1,0 +1,18 @@
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedA\A-1000-1000\p1000-1000-2.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedA\A-1000-1000\p1000-1000-7.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedA\A-1000-1000\p1000-1000-12.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedA\A-1000-1000\p1000-1000-17.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedA\A-1000-1000\p1000-1000-22.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedA\A-1000-1000\p1000-1000-27.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedB\B-1000-1000\p1000-1000-32.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedB\B-1000-1000\p1000-1000-37.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedB\B-1000-1000\p1000-1000-42.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedB\B-1000-1000\p1000-1000-47.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedB\B-1000-1000\p1000-1000-52.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Avella\Test bedB\B-1000-1000\p1000-1000-57.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Guastaroba\C-1000-1000\p1000-1000-62.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Guastaroba\C-1000-1000\p1000-1000-67.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Guastaroba\C-1000-1000\p1000-1000-72.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Guastaroba\C-1000-1000\p1000-1000-77.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Guastaroba\C-1000-1000\p1000-1000-82.plc
+D:\IFNMG\TCC\CFLP\BasedeDados\Guastaroba\C-1000-1000\p1000-1000-87.plc
