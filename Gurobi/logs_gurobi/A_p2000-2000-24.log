@@ -1,0 +1,115 @@
+
+Gurobi 13.0.3 (win64) logging started Mon Nov  9 09:42:43 2026
+
+Set parameter LogFile to value "logs_gurobi\A_p2000-2000-24.log"
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11.0 (22621.2))
+
+CPU model: Intel(R) Core(TM) i5-7300HQ CPU @ 2.50GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 4 physical cores, 4 logical processors, using up to 4 threads
+
+Non-default parameters:
+TimeLimit  2.9394653830002062e+02
+MIPGap  0
+LogToConsole  0
+
+Academic license 2814019 - for non-commercial use only - registered to hr___@aluno.ifnmg.edu.br
+Optimize a model with 4000 rows, 4002000 columns and 8002000 nonzeros (Min)
+Model fingerprint: 0x2d502554
+Model has 4001639 linear objective coefficients
+Variable types: 4000000 continuous, 2000 integer (2000 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+02]
+  Objective range  [1e-01, 1e+03]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [5e+00, 3e+01]
+
+Found heuristic solution: objective 962283.71126
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 0 rows and 0 columns (presolve time = 10s)...
+Presolve removed 0 rows and 0 columns (presolve time = 15s)...
+Presolve time: 17.93s
+Presolved: 4000 rows, 4002000 columns, 8002000 nonzeros
+Variable types: 4000000 continuous, 2000 integer (2000 binary)
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.44s
+
+Barrier statistics:
+ AA' NZ     : 4.000e+06
+ Factor NZ  : 8.002e+06 (roughly 1.7 GB of memory)
+ Factor Ops : 2.134e+10 (roughly 1 second per iteration)
+ Threads    : 2
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   5.06331673e+08 -2.67054709e+08  7.62e+03 7.64e+01  6.31e+02    37s
+   1   2.92056120e+07 -9.25426699e+07  4.91e+02 5.12e-13  4.80e+01    39s
+   2   4.38277673e+06 -1.30985674e+07  6.58e+01 4.26e-13  6.52e+00    41s
+   3   5.47876580e+05 -2.13231892e+06  2.42e+00 3.48e-13  4.81e-01    44s
+   4   4.05229686e+05 -1.09039891e+06  7.45e-02 2.74e-13  1.90e-01    46s
+   5   3.76334668e+05 -6.58331358e+05  1.46e-02 2.10e-13  1.30e-01    47s
+   6   3.31359237e+05 -3.28776330e+05  1.14e-06 2.02e-13  8.25e-02    50s
+   7   3.00016814e+05 -1.25666653e+05  1.16e-06 1.60e-13  5.32e-02    52s
+
+Barrier performed 7 iterations in 51.86 seconds (24.41 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 11.66s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+  134857    9.6083665e+04   0.000000e+00   0.000000e+00     60s
+
+Root relaxation: objective 9.608367e+04, 134857 iterations, 38.17 seconds (14.98 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 96083.6651    0   57 962283.711 96083.6651  90.0%     -   64s
+H    0     0                    109916.22842 96083.6651  12.6%     -   64s
+H    0     0                    109717.29841 96083.6651  12.4%     -   66s
+H    0     0                    105548.48114 96083.6651  8.97%     -   69s
+H    0     0                    100962.26737 96083.6651  4.83%     -   70s
+H    0     0                    100710.40561 96083.6651  4.59%     -   71s
+H    0     0                    100459.79145 96083.6651  4.36%     -   72s
+H    0     0                    100344.69511 96083.6651  4.25%     -   72s
+H    0     0                    100236.67415 96083.6651  4.14%     -   72s
+     0     0 96159.1132    0   38 100236.674 96159.1132  4.07%     -  102s
+     0     0 96163.5932    0   38 100236.674 96163.5932  4.06%     -  119s
+     0     0 96163.6059    0   38 100236.674 96163.6059  4.06%     -  122s
+     0     0 96176.7978    0   36 100236.674 96176.7978  4.05%     -  143s
+     0     0 96177.6585    0   37 100236.674 96177.6585  4.05%     -  151s
+     0     0 96177.6862    0   37 100236.674 96177.6862  4.05%     -  154s
+     0     0 96183.9698    0   38 100236.674 96183.9698  4.04%     -  176s
+     0     0 96184.8507    0   38 100236.674 96184.8507  4.04%     -  193s
+     0     0 96184.8883    0   40 100236.674 96184.8883  4.04%     -  197s
+     0     0 96184.8927    0   39 100236.674 96184.8927  4.04%     -  200s
+     0     0 96187.1650    0   28 100236.674 96187.1650  4.04%     -  219s
+     0     0 96187.4262    0   31 100236.674 96187.4262  4.04%     -  227s
+     0     0 96187.4413    0   30 100236.674 96187.4413  4.04%     -  230s
+     0     0 96189.5946    0   27 100236.674 96189.5946  4.04%     -  259s
+     0     0 96190.0270    0   27 100236.674 96190.0270  4.04%     -  276s
+     0     0 96190.0346    0   28 100236.674 96190.0346  4.04%     -  279s
+     0     0          -    0      100236.674 96190.0346  4.04%     -  293s
+
+Cutting planes:
+  Implied bound: 265
+  MIR: 116
+  Flow cover: 7
+  Relax-and-lift: 19
+
+Explored 1 nodes (137092 simplex iterations) in 294.55 seconds (94.77 work units)
+Thread count was 4 (of 4 available processors)
+
+Solution count 9: 100237 100345 100460 ... 962284
+
+Time limit reached
+Best objective 1.002366741499e+05, best bound 9.619003457475e+04, gap 4.0371%
+
+User-callback calls 14048, time in user-callback 0.21 sec
