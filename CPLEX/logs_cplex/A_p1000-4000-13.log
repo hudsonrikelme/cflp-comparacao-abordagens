@@ -1,0 +1,47 @@
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               297.64943429999403
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Presolve has eliminated 0 rows and 0 columns...
+Presolve has improved bounds 4065721 times...
+Tried aggregator 1 time.
+Reduced MIP has 5000 rows, 4001000 columns, and 8001000 nonzeros.
+Reduced MIP has 1000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 6.99 sec. (21715.23 ticks)
+Presolve has eliminated 0 rows and 0 columns...
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 24 rows and 24000 columns.
+Reduced MIP has 4976 rows, 3977000 columns, and 7953000 nonzeros.
+Reduced MIP has 1000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 16.47 sec. (22830.63 ticks)
+Probing time = 1.83 sec. (170.29 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 150.24 sec. (108016.47 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0   354141.0448    20                 354141.0448    39408         
+*     0+    0                       364685.4595   354141.0448             2.89%
+*     0+    0                       354825.3870   354141.0448             0.19%
+      0     0   354177.3970    13   354825.3870     Cuts: 261    39804    0.18%
+*     0+    0                       354290.9822   354177.3970             0.03%
+      0     0   354179.6319    14   354290.9822      Cuts: 82    39937    0.03%
+
+Implied bound cuts applied:  122
+Flow cuts applied:  6
+Mixed integer rounding cuts applied:  11
+Lift and project cuts applied:  1
+Gomory fractional cuts applied:  5
+
+Root node processing (before b&c):
+  Real time             =  299.38 sec. (227456.31 ticks)
+Parallel b&c, 4 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  299.38 sec. (227456.31 ticks)

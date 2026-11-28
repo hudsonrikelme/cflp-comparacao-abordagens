@@ -1,0 +1,47 @@
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               297.88995769999747
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Presolve has eliminated 0 rows and 0 columns...
+Presolve has improved bounds 3600000 times...
+Tried aggregator 1 time.
+Reduced MIP has 4200 rows, 3601200 columns, and 7201200 nonzeros.
+Reduced MIP has 1200 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 6.44 sec. (22960.99 ticks)
+Presolve has eliminated 0 rows and 0 columns...
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 18 rows and 21600 columns.
+Reduced MIP has 4182 rows, 3579600 columns, and 7158000 nonzeros.
+Reduced MIP has 1200 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 14.49 sec. (23947.43 ticks)
+Probing time = 1.67 sec. (153.12 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 83.78 sec. (23728.20 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0    43964.3160   231                  43964.3160    11002         
+*     0+    0                       102268.6929    43964.3160            57.01%
+*     0+    0                        98075.6588    43964.3160            55.17%
+      0     0    45981.0722   231    98075.6588    Cuts: 1145    13462   53.12%
+*     0+    0                        90018.0250    45981.0722            48.92%
+      0     0    47142.2671   177    90018.0250    Cuts: 1145    15661   47.63%
+
+Implied bound cuts applied:  2934
+Flow cuts applied:  73
+Mixed integer rounding cuts applied:  128
+Lift and project cuts applied:  28
+Gomory fractional cuts applied:  1
+
+Root node processing (before b&c):
+  Real time             =  299.08 sec. (231692.43 ticks)
+Parallel b&c, 4 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  299.08 sec. (231692.43 ticks)

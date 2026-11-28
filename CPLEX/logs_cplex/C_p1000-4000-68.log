@@ -1,0 +1,86 @@
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               297.51311140001053
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Presolve has eliminated 0 rows and 0 columns...
+Presolve has improved bounds 4155043 times...
+Tried aggregator 1 time.
+Reduced MIP has 5000 rows, 4001000 columns, and 8001000 nonzeros.
+Reduced MIP has 1000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 7.00 sec. (21724.12 ticks)
+Presolve has eliminated 0 rows and 0 columns...
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 25 rows and 25000 columns.
+Reduced MIP has 4975 rows, 3976000 columns, and 7951000 nonzeros.
+Reduced MIP has 1000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 16.94 sec. (22834.22 ticks)
+Probing time = 1.97 sec. (170.24 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 17.53 sec. (9541.54 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0   1.47667e+07   471                 1.47667e+07     2954         
+*     0+    0                       1.50670e+07   1.47667e+07             1.99%
+*     0+    0                       1.50585e+07   1.47667e+07             1.94%
+      0     0   1.49757e+07   177   1.50585e+07    Cuts: 1343     3843    0.55%
+      0     0   1.50036e+07    54   1.50585e+07    Cuts: 1343     4307    0.36%
+*     0+    0                       1.50302e+07   1.50036e+07             0.18%
+      0     0   1.50054e+07    41   1.50302e+07     Cuts: 392     4382    0.16%
+*     0+    0                       1.50288e+07   1.50054e+07             0.16%
+*     0+    0                       1.50257e+07   1.50054e+07             0.14%
+*     0+    0                       1.50212e+07   1.50054e+07             0.10%
+*     0+    0                       1.50203e+07   1.50054e+07             0.10%
+*     0+    0                       1.50203e+07   1.50054e+07             0.10%
+      0     0  -1.00000e+75     0   1.50203e+07   1.50054e+07     4382    0.10%
+      0     0   1.50061e+07    39   1.50203e+07     Cuts: 223     4409    0.09%
+      0     0   1.50062e+07    41   1.50203e+07     Cuts: 188     4424    0.09%
+      0     0   1.50063e+07    40   1.50203e+07     Cuts: 191     4437    0.09%
+*     0+    0                       1.50172e+07   1.50063e+07             0.07%
+Heuristic still looking.
+Detecting symmetries...
+      0     2   1.50063e+07    40   1.50172e+07   1.50063e+07     4437    0.07%
+Elapsed time = 257.95 sec. (177189.66 ticks, tree = 0.02 MB, solutions = 9)
+      1     3   1.50074e+07    40   1.50172e+07   1.50067e+07     4448    0.07%
+      2     4   1.50077e+07    39   1.50172e+07   1.50067e+07     4451    0.07%
+      3     5   1.50079e+07    38   1.50172e+07   1.50067e+07     4455    0.07%
+      4     6   1.50084e+07    37   1.50172e+07   1.50067e+07     4459    0.07%
+      5     3   1.50067e+07    40   1.50172e+07   1.50067e+07     4440    0.07%
+      7     4   1.50084e+07    39   1.50172e+07   1.50067e+07     4451    0.07%
+      8     8   1.50125e+07    40   1.50172e+07   1.50075e+07     4493    0.07%
+     11     9   1.50086e+07    37   1.50172e+07   1.50075e+07     4473    0.07%
+     12    10   1.50091e+07    36   1.50172e+07   1.50075e+07     4477    0.07%
+     21    16   1.50097e+07    29   1.50172e+07   1.50075e+07     4532    0.07%
+Elapsed time = 268.38 sec. (182310.08 ticks, tree = 7.03 MB, solutions = 9)
+     31    25   1.50101e+07    28   1.50172e+07   1.50075e+07     4596    0.07%
+     42    36   1.50147e+07    32   1.50172e+07   1.50075e+07     4686    0.07%
+     51    45   1.50098e+07    27   1.50172e+07   1.50075e+07     4745    0.07%
+     62    48   1.50108e+07    26   1.50172e+07   1.50075e+07     4757    0.07%
+     72    58   1.50119e+07    21   1.50172e+07   1.50075e+07     4824    0.07%
+     79    65        cutoff         1.50172e+07   1.50075e+07     4858    0.07%
+     84    71        cutoff         1.50172e+07   1.50075e+07     4903    0.07%
+     91    73   1.50083e+07    39   1.50172e+07   1.50081e+07     4933    0.06%
+     98    77   1.50133e+07    19   1.50172e+07   1.50081e+07     4937    0.06%
+    106    86   1.50105e+07    30   1.50172e+07   1.50081e+07     4970    0.06%
+Elapsed time = 292.44 sec. (193083.16 ticks, tree = 44.11 MB, solutions = 9)
+    114    91   1.50143e+07    12   1.50172e+07   1.50081e+07     4979    0.06%
+    122   100   1.50144e+07    15   1.50172e+07   1.50081e+07     5016    0.06%
+
+Implied bound cuts applied:  1863
+Flow cuts applied:  77
+Mixed integer rounding cuts applied:  10
+Lift and project cuts applied:  6
+Gomory fractional cuts applied:  7
+
+Root node processing (before b&c):
+  Real time             =  253.64 sec. (176326.73 ticks)
+Parallel b&c, 4 threads:
+  Real time             =   46.69 sec. (20757.27 ticks)
+  Sync time (average)   =    9.91 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  300.33 sec. (197084.00 ticks)

@@ -1,0 +1,58 @@
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               297.6099006000004
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Presolve has eliminated 0 rows and 0 columns...
+Presolve has improved bounds 4029179 times...
+Tried aggregator 1 time.
+Reduced MIP has 4000 rows, 4002000 columns, and 8002000 nonzeros.
+Reduced MIP has 2000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 7.14 sec. (40796.93 ticks)
+Presolve has eliminated 0 rows and 0 columns...
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 7 rows and 14000 columns.
+Reduced MIP has 3993 rows, 3988000 columns, and 7974000 nonzeros.
+Reduced MIP has 2000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 16.67 sec. (41844.57 ticks)
+Probing time = 1.70 sec. (170.63 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 77.89 sec. (13793.73 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0   128126.9666   688                 128126.9666     6267         
+*     0+    0                       370187.3658   128126.9666            65.39%
+*     0+    0                       349373.5796   128126.9666            63.33%
+      0     0   141955.7828   655   349373.5796    Cuts: 1098     8259   59.37%
+      0     0   149806.3848   522   349373.5796    Cuts: 1098    10222   57.12%
+*     0+    0                       302477.5361   149806.3848            50.47%
+      0     0   154713.2746   463   302477.5361    Cuts: 1098    12068   48.85%
+*     0+    0                       276172.3961   154713.2746            43.98%
+*     0+    0                       250827.2251   154713.2746            38.32%
+*     0+    0                       181879.8393   154713.2746            14.94%
+*     0+    0                       174917.4383   154713.2746            11.55%
+*     0+    0                       172054.2979   154713.2746            10.08%
+*     0+    0                       171465.1164   154713.2746             9.77%
+*     0+    0                       171269.6595   154713.2746             9.67%
+Advanced basis not built.
+      0     0  -1.00000e+75     0   171269.6595   154713.2746    12068    9.67%
+      0     0        cutoff         171269.6595   154713.2746    12068    9.67%
+Elapsed time = 299.02 sec. (256784.68 ticks, tree = 0.01 MB, solutions = 10)
+
+Implied bound cuts applied:  2851
+Flow cuts applied:  7
+Lift and project cuts applied:  47
+Gomory fractional cuts applied:  7
+
+Root node processing (before b&c):
+  Real time             =  299.83 sec. (257189.09 ticks)
+Parallel b&c, 4 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  299.83 sec. (257189.09 ticks)

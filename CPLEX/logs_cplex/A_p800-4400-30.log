@@ -1,0 +1,47 @@
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               297.64642599999206
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Presolve has eliminated 0 rows and 0 columns...
+Presolve has improved bounds 3520000 times...
+Tried aggregator 1 time.
+Reduced MIP has 5200 rows, 3520800 columns, and 7040800 nonzeros.
+Reduced MIP has 800 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 6.34 sec. (15733.42 ticks)
+Presolve has eliminated 0 rows and 0 columns...
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 28 rows and 22400 columns.
+Reduced MIP has 5172 rows, 3498400 columns, and 6996000 nonzeros.
+Reduced MIP has 800 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 14.70 sec. (16731.74 ticks)
+Probing time = 1.67 sec. (149.75 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 17.39 sec. (11664.54 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0    47172.8330   336                  47172.8330     9251         
+*     0+    0                       169204.3441    47172.8330            72.12%
+*     0+    0                       160039.1183    47172.8330            70.52%
+      0     0    50028.9203   310   160039.1183    Cuts: 1393    11272   68.74%
+*     0+    0                       152535.6730    50028.9203            67.20%
+      0     0    53208.6539   333   152535.6730    Cuts: 1393    13716   65.12%
+*     0+    0                       139437.4132    53208.6539            61.84%
+      0     0    55090.7226   293   139437.4132    Cuts: 1393    16142   60.49%
+Advanced basis not built.
+
+Implied bound cuts applied:  3764
+Lift and project cuts applied:  14
+
+Root node processing (before b&c):
+  Real time             =  299.17 sec. (203387.09 ticks)
+Parallel b&c, 4 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  299.17 sec. (203387.09 ticks)

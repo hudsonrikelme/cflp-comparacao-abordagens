@@ -1,0 +1,43 @@
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               297.68342459999258
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Presolve has eliminated 0 rows and 0 columns...
+Presolve has improved bounds 4082707 times...
+Tried aggregator 1 time.
+Reduced MIP has 5000 rows, 4001000 columns, and 8001000 nonzeros.
+Reduced MIP has 1000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 7.08 sec. (21716.01 ticks)
+Presolve has eliminated 0 rows and 0 columns...
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 23 rows and 23000 columns.
+Reduced MIP has 4977 rows, 3978000 columns, and 7955000 nonzeros.
+Reduced MIP has 1000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 16.72 sec. (22826.70 ticks)
+Probing time = 1.75 sec. (170.33 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 175.95 sec. (123388.16 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0   338750.2403    24                 338750.2403    45727         
+*     0+    0                       357807.1722   338750.2403             5.33%
+*     0+    0                       339366.2659   338750.2403             0.18%
+
+Implied bound cuts applied:  102
+Flow cuts applied:  34
+Mixed integer rounding cuts applied:  122
+Gomory fractional cuts applied:  5
+
+Root node processing (before b&c):
+  Real time             =  298.58 sec. (209181.11 ticks)
+Parallel b&c, 4 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  298.58 sec. (209181.11 ticks)

@@ -1,0 +1,44 @@
+Version identifier: 22.2.0.0 | 2026-05-04 | 5dff98e58
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_TimeLimit                               297.55243879999034
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Presolve has eliminated 0 rows and 0 columns...
+Presolve has improved bounds 4000000 times...
+Tried aggregator 1 time.
+Reduced MIP has 5000 rows, 4001000 columns, and 8001000 nonzeros.
+Reduced MIP has 1000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 7.20 sec. (21694.61 ticks)
+Presolve has eliminated 0 rows and 0 columns...
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve eliminated 20 rows and 20000 columns.
+Reduced MIP has 4980 rows, 3981000 columns, and 7961000 nonzeros.
+Reduced MIP has 1000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 16.67 sec. (22797.88 ticks)
+Probing time = 1.80 sec. (170.46 ticks)
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 89.00 sec. (18901.45 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0    47598.4594   293                  47598.4594    10978         
+*     0+    0                       142551.2338    47598.4594            66.61%
+*     0+    0                       135768.7724    47598.4594            64.94%
+      0     0    50200.9185   284   135768.7724    Cuts: 1345    13200   63.02%
+*     0+    0                       123177.0417    50200.9185            59.24%
+      0     0    52822.0553   292   123177.0417    Cuts: 1345    16008   57.12%
+
+Implied bound cuts applied:  3761
+Lift and project cuts applied:  22
+
+Root node processing (before b&c):
+  Real time             =  298.34 sec. (206606.88 ticks)
+Parallel b&c, 4 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =  298.34 sec. (206606.88 ticks)
